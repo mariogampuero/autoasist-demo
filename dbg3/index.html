@@ -2,7 +2,7 @@
 <html>
 <head><script>
 (function(){var logs=[];function show(){var d=document.getElementById('dbglog');if(!d){d=document.createElement('pre');d.id='dbglog';d.setAttribute('aria-label','debug log');d.style.cssText='position:fixed;z-index:99999;left:0;top:0;max-height:60vh;overflow:auto;background:#fff;color:#000;font-size:10px;margin:0;opacity:.9;white-space:pre-wrap';document.body.appendChild(d);}d.textContent=logs.slice(-60).join('\n');}
-['error','warn','log'].forEach(function(k){var o=console[k];console[k]=function(){try{logs.push(k+': '+Array.prototype.map.call(arguments,String).join(' ').slice(0,200));if(document.body)show();}catch(e){}o.apply(console,arguments);};});
+['error','warn','log','info','debug'].forEach(function(k){var o=console[k];console[k]=function(){try{logs.push(k+': '+Array.prototype.map.call(arguments,String).join(' ').slice(0,200));if(document.body)show();}catch(e){}o.apply(console,arguments);};});
 window.addEventListener('error',function(e){logs.push('onerror: '+e.message);show();});})();
 </script>
   <!--
@@ -18,7 +18,7 @@ window.addEventListener('error',function(e){logs.push('onerror: '+e.message);sho
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
   -->
-  <base href="/autoasist-demo/debug/">
+  <base href="/autoasist-demo/dbg3/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
