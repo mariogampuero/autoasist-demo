@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head><script>
+(function(){var logs=[];function show(){var d=document.getElementById('dbglog');if(!d){d=document.createElement('pre');d.id='dbglog';d.setAttribute('aria-label','debug log');d.style.cssText='position:fixed;z-index:99999;left:0;top:0;max-height:40vh;overflow:auto;background:#fff;color:#000;font-size:10px;margin:0;opacity:.9;white-space:pre-wrap';document.body.appendChild(d);}d.textContent=logs.slice(-40).join('\n');}
+['error','warn','log'].forEach(function(k){var o=console[k];console[k]=function(){try{logs.push(k+': '+Array.prototype.map.call(arguments,String).join(' ').slice(0,300));if(document.body)show();}catch(e){}o.apply(console,arguments);};});
+window.addEventListener('error',function(e){logs.push('onerror: '+e.message);show();});})();
+</script>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/autoasist-demo/debug/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="pickup_truck_app">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>pickup_truck_app</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
