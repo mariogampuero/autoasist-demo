@@ -97126,7 +97126,7 @@ $S:625}
 A.Ls.prototype={
 G(a){var s=null,r=A.aHq(B.an,s,B.a_,B.dU,B.a_)
 r=A.wI(s,new A.pB(s,B.l,s,s,0,B.pE,new A.cq(A.ec(20),B.DD)),r,B.Ib,B.kH,!0)
-return new A.C6(B.AG,A.au(["/login",new A.a3j(),"/cliente",new A.a3k(),"/buscar",new A.a3l(),"/confirmar",new A.a3n(),"/servicio",new A.a3o(),"/vehiculos",new A.a3p(),"/pagos",new A.a3q(),"/historial",new A.a3r(),"/perfil",new A.a3s(),"/gruero",new A.a3t(),"/gruero/servicio",new A.a3u(),"/gruero/suscripcion",new A.a3m()],t.N,t.Ab),"AutoAsist",r,!1,s)}}
+return new A.C6(B.AG,A.au(["/login",new A.a3j(),"/cliente",new A.a3k(),"/buscar",new A.a3l(),"/confirmar",new A.a3n(),"/servicio",new A.a3o(),"/vehiculos",new A.a3p(),"/pagos",new A.a3q(),"/historial",new A.a3r(),"/perfil",new A.a3s(),"/gruero",new A.a3t(),"/gruero/servicio",new A.a3u(),"/gruero/suscripcion",new A.a3m()],t.N,t.Ab),"AutoAssist",r,!1,s)}}
 A.a3j.prototype={
 $1(a){return B.AG},
 $S:626}
@@ -97307,7 +97307,7 @@ A.vz(p.e,"/servicio",A.aUK("/cliente"),t.X)},
 $S:0}
 A.uJ.prototype={
 G(a){var s=null,r=$.i7()
-return A.jv(A.l0("AutoAsist Gruero"),s,new A.fC(new A.a6s(r),s,r,s),B.Jv,s)}}
+return A.jv(A.l0("AutoAssist Gruero"),s,new A.fC(new A.a6s(r),s,r,s),B.Jv,s)}}
 A.a6s.prototype={
 $2(a,b){var s,r,q,p=null,o=this.a,n=o.w,m=n!=null,l=m&&n.x===B.e1
 if(m){m=n.x
@@ -97458,7 +97458,7 @@ case 6:case 1:return A.N(q,r)
 case 2:return A.M(o.at(-1),r)}})
 return A.O($async$u_,r)},
 G(a){var s=null
-return A.jv(A.l0("AutoAsist"),s,new A.fC(new A.aub(this),s,this.d,s),B.G3,s)}}
+return A.jv(A.l0("AutoAssist"),s,new A.fC(new A.aub(this),s,this.d,s),B.G3,s)}}
 A.auc.prototype={
 $1(a){var s,r,q=this.a,p=q.d.w,o=q.c
 o.toString
@@ -97522,7 +97522,7 @@ return s.d=!s.d},
 $S:0}
 A.w4.prototype={
 G(a){var s=null
-return A.jv(s,B.a_,A.w7(!0,new A.bE(B.IX,A.dG(A.b([B.nd,B.Ke,B.bJ,A.bB("AutoAsist",s,s,s,A.aNv().$1$textStyle(B.YD),B.dy,s),B.ce,B.a0g,B.nd,new A.FS(B.K1,"Necesito una gr\xfaa","Entrar como cliente",new A.aiN(a),s),B.bJ,new A.FS(B.cL,"Tengo una gr\xfaa","Entrar como gruero",new A.aiO(a),s),B.VK,B.a0B],t.p),B.dV,B.N,B.ac),s),B.ar,!0),s,s)}}
+return A.jv(s,B.a_,A.w7(!0,new A.bE(B.IX,A.dG(A.b([B.nd,B.Ke,B.bJ,A.bB("AutoAssist",s,s,s,A.aNv().$1$textStyle(B.YD),B.dy,s),B.ce,B.a0g,B.nd,new A.FS(B.K1,"Necesito una gr\xfaa","Entrar como cliente",new A.aiN(a),s),B.bJ,new A.FS(B.cL,"Tengo una gr\xfaa","Entrar como gruero",new A.aiO(a),s),B.VK,B.a0B],t.p),B.dV,B.N,B.ac),s),B.ar,!0),s,s)}}
 A.aiN.prototype={
 $0(){return A.vz(this.a,"/cliente",new A.aiM(),t.X)},
 $S:0}
