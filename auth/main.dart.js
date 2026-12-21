@@ -106417,7 +106417,7 @@ $S:37}
 A.Pz.prototype={
 H(a){var s=null,r=A.aUj(B.ar,s,B.M,B.bG,B.M)
 r=A.zv(s,new A.rA(s,B.k,s,s,0,B.qH,new A.cM(A.du(20),B.Fp)),r,B.Kr,B.io,!0)
-return new A.Fr(A.hS(B.rD),A.a5(["/login",new A.a9o(),"/correo",new A.a9p(),"/rol",new A.a9q(),"/demo-rol",new A.a9x(),"/admin",new A.a9y(),"/empresa",new A.a9z(),"/cliente",new A.a9A(),"/buscar",new A.a9B(),"/confirmar",new A.a9C(),"/servicio",new A.a9D(),"/vehiculos",new A.a9E(),"/pagos",new A.a9r(),"/historial",new A.a9s(),"/perfil",new A.a9t(),"/gruero",new A.a9u(),"/gruero/servicio",new A.a9v(),"/gruero/suscripcion",new A.a9w()],t.N,t.Ab),"AutoAsist",r,!1,s)}}
+return new A.Fr(A.hS(B.rD),A.a5(["/login",new A.a9o(),"/correo",new A.a9p(),"/rol",new A.a9q(),"/demo-rol",new A.a9x(),"/admin",new A.a9y(),"/empresa",new A.a9z(),"/cliente",new A.a9A(),"/buscar",new A.a9B(),"/confirmar",new A.a9C(),"/servicio",new A.a9D(),"/vehiculos",new A.a9E(),"/pagos",new A.a9r(),"/historial",new A.a9s(),"/perfil",new A.a9t(),"/gruero",new A.a9u(),"/gruero/servicio",new A.a9v(),"/gruero/suscripcion",new A.a9w()],t.N,t.Ab),"AutoAssist",r,!1,s)}}
 A.a9o.prototype={
 $1(a){return B.y2},
 $S:691}
@@ -106869,7 +106869,7 @@ A.ii(n.e,"/servicio",A.b8K("/cliente"),t.X)},
 $S:0}
 A.Ro.prototype={
 H(a){var s=null,r=$.hU()
-return A.f4(A.hT("AutoAsist Gruero",s),s,new A.h0(new A.ad1(r),s,r,s),B.M_,s)}}
+return A.f4(A.hT("AutoAssist Gruero",s),s,new A.h0(new A.ad1(r),s,r,s),B.M_,s)}}
 A.ad1.prototype={
 $2(a,b){var s,r,q,p=null,o=this.a,n=o.w,m=n!=null,l=m&&n.x===B.dw
 if(m){m=n.x
@@ -107292,7 +107292,7 @@ A.a00.prototype={
 H(a){var s=null,r=this.c,q=r.f===B.fR,p=q?B.Md:B.M6
 p=A.fD(A.Ei(p,q?B.bH:B.eh,72),s,s)
 r=q?"Tu cuenta de "+A.nB(r.e).toLowerCase()+" est\xe1 en revisi\xf3n":"Tu cuenta est\xe1 suspendida"
-return A.f4(s,s,A.q7(!0,new A.bm(B.Le,A.cJ(A.b([p,B.f5,new A.fx(r,s),B.bW,A.aQ(q?"Un administrador revisa tus datos y te avisa cuando puedas empezar a recibir servicios.":"Si crees que es un error, escribe al equipo de AutoAsist.",s,s,s,s,B.DR,s,s),B.a_3,new A.wk("Cerrar sesi\xf3n",new A.aCk(a),s)],t.p),B.c2,B.y3,B.H),s),B.a6,!0),s,s)}}
+return A.f4(s,s,A.q7(!0,new A.bm(B.Le,A.cJ(A.b([p,B.f5,new A.fx(r,s),B.bW,A.aQ(q?"Un administrador revisa tus datos y te avisa cuando puedas empezar a recibir servicios.":"Si crees que es un error, escribe al equipo de AutoAssist.",s,s,s,s,B.DR,s,s),B.a_3,new A.wk("Cerrar sesi\xf3n",new A.aCk(a),s)],t.p),B.c2,B.y3,B.H),s),B.a6,!0),s,s)}}
 A.aCk.prototype={
 $0(){var s=0,r=A.w(t.H),q=this,p
 var $async$$0=A.q(function(a,b){if(a===1)return A.t(b,r)
@@ -107328,7 +107328,7 @@ Tr(){var s=null,r=this.e,q=r?s:this.gakd()
 r=r?s:new A.aEH(this)
 return A.b([new A.Jq(B.TE,"Continuar con Google",q,s),B.an,new A.Jq(B.MJ,"Continuar con correo",r,s)],t.p)},
 a_l(a,b){var s=null
-return A.aQ("AutoAsist",s,s,s,s,A.aSw().$1$textStyle(A.fw(s,s,a,s,s,s,s,s,s,s,s,b,s,s,B.be,s,s,!0,s,s,s,s,s,s,s,s)),B.cu,s)},
+return A.aQ("AutoAssist",s,s,s,s,A.aSw().$1$textStyle(A.fw(s,s,a,s,s,s,s,s,s,s,s,b,s,s,B.be,s,s,!0,s,s,s,s,s,s,s,s)),B.cu,s)},
 H(a){return A.F0(new A.aEL(this))}}
 A.aEK.prototype={
 $1(a){return!1},
@@ -107437,7 +107437,7 @@ case 6:case 1:return A.u(q,r)
 case 2:return A.t(o.at(-1),r)}})
 return A.v($async$vB,r)},
 H(a){var s=null
-return A.f4(A.hT("AutoAsist",s),s,new A.h0(new A.aEP(this),s,this.d,s),B.I3,s)}}
+return A.f4(A.hT("AutoAssist",s),s,new A.h0(new A.aEP(this),s,this.d,s),B.I3,s)}}
 A.aEQ.prototype={
 $1(a){var s,r,q=this.a,p=q.d.w,o=q.c
 o.toString
@@ -107759,7 +107759,7 @@ return A.u(null,r)}})
 return A.v($async$$0,r)},
 $S:6}
 A.VY.prototype={
-H(a){var s=null,r=A.aQ("AutoAsist",s,s,s,s,A.aSw().$1$textStyle(B.a2i),B.cu,s),q=A.aQ("Hola, "+$.dJ().gyv()+". \xbfC\xf3mo usar\xe1s la app?",s,s,s,s,B.DK,B.cu,s)
+H(a){var s=null,r=A.aQ("AutoAssist",s,s,s,s,A.aSw().$1$textStyle(B.a2i),B.cu,s),q=A.aQ("Hola, "+$.dJ().gyv()+". \xbfC\xf3mo usar\xe1s la app?",s,s,s,s,B.DK,B.cu,s)
 return A.f4(s,B.M,A.q7(!0,new A.bm(B.iI,A.cJ(A.b([B.dV,B.rw,B.bi,r,B.aI,q,B.dV,new A.Jr(B.ME,"Necesito una gr\xfaa","Entrar como cliente",new A.as5(a),s),B.bi,new A.Jr(B.bR,"Tengo una gr\xfaa","Entrar como gruero",new A.as6(a),s),B.o6,B.a5L,A.nR(A.aQ("Cerrar sesi\xf3n",s,s,s,s,B.a1D,s,s),new A.as7(a),s)],t.p),B.c2,B.z,B.H),s),B.a6,!0),s,s)}}
 A.as5.prototype={
 $0(){return A.ii(this.a,"/cliente",new A.as4(),t.X)},

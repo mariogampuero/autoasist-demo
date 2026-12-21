@@ -1,11 +1,11 @@
 {
-    "name": "pickup_truck_app",
-    "short_name": "pickup_truck_app",
+    "name": "AutoAssist",
+    "short_name": "AutoAssist",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "AutoAssist: pide una grúa en Lima.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
